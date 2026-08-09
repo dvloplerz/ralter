@@ -1,0 +1,12 @@
+[project]
+name = "nim-proxy-py"
+version = "0.1.0"
+description = "Python port of NVIDIA NIM rate limiter proxy"
+dependencies = [
+    "aiohttp>=3.9.0",
+    "uvloop>=0.22; sys_platform != 'win32'",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
